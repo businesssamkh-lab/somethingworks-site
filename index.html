@@ -3,18 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>SomethingWorks · Meta ads for online stores</title>
-<meta name="description" content="Your Meta budget went up. Your sales didn't. SomethingWorks becomes your whole ads team and gets you more sales from the money you already spend on Meta. Book a 15-minute call.">
+<title>SomethingWorks · Meta performance marketing for online stores</title>
+<meta name="description" content="You keep spending more on Meta. Your sales stay flat. SomethingWorks is your performance marketing team, with new ads every week. Book a 15-minute call.">
 <link rel="canonical" href="https://somethingworks.io/">
 <meta name="theme-color" content="#07130E">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SomethingWorks">
 <meta property="og:url" content="https://somethingworks.io/">
-<meta property="og:title" content="SomethingWorks · Meta ads for online stores">
-<meta property="og:description" content="Your Meta budget went up. Your sales didn't. We become your whole ads team: more sales from the money you already spend on Meta.">
-<meta property="og:image" content="https://somethingworks.io/og-image.jpg">
+<meta property="og:title" content="SomethingWorks · Meta performance marketing for online stores">
+<meta property="og:description" content="You keep spending more on Meta. Your sales stay flat. We become your performance marketing team: more sales from the money you already spend on Meta.">
+<meta property="og:image" content="https://somethingworks.io/og-image.jpg?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SomethingWorks: You keep spending more on Meta. Your sales stay flat.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-48.png" type="image/png" sizes="48x48">
@@ -115,7 +116,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--brass);outline-offs
 .report::before{content:"";position:absolute;inset:-1px;border-radius:22px;padding:1px;background:linear-gradient(140deg,rgba(205,178,127,.55),transparent 35%,transparent 70%,rgba(205,178,127,.25));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
 .rep-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:18px}
 .rep-title{display:flex;align-items:center;gap:10px;font:600 15px/1 var(--sans);color:var(--text)}
-.rep-title .dot{width:8px;height:8px;border-radius:50%;background:#8FD19E;box-shadow:0 0 10px #8FD19E}
+.rep-title .dot{width:8px;height:8px;border-radius:50%;background:var(--brass)}
 .chip{font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:6px 9px;border-radius:999px;border:1px solid var(--edge-2);color:var(--text-2)}
 .chip.brass{border-color:rgba(205,178,127,.5);color:var(--brass)}
 .kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
@@ -131,7 +132,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--brass);outline-offs
 .chart-head i.base{background:repeating-linear-gradient(90deg,var(--sage) 0 4px,transparent 4px 7px)}
 .chart svg{width:100%;height:auto}
 .chart .axis{display:flex;justify-content:space-between;font:500 10px/1 var(--mono);color:var(--muted);margin-top:4px}
-.rep-note{margin:12px 2px 0;font-size:12px;line-height:1.45;color:var(--muted)}
+.rep-note{margin:12px 2px 0;font-size:14px;line-height:1.45;color:var(--text-2)}
 .line{stroke-dasharray:520;stroke-dashoffset:0}
 .js .line.ready{stroke-dashoffset:520}
 .js .line.draw{transition:stroke-dashoffset 1.8s cubic-bezier(.3,.7,.2,1);stroke-dashoffset:0}
@@ -213,12 +214,10 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--brass);outline-offs
 /* steps */
 .steps{list-style:none;padding:0;margin:0;display:grid;gap:14px;counter-reset:s}
 .steps li{position:relative;border:1px solid var(--edge);background:var(--panel);border-radius:var(--r);padding:26px 24px;min-width:0}
-.steps .num{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid rgba(205,178,127,.5);font:500 14px/1 var(--mono);color:var(--brass);margin-bottom:18px}
 .steps h3{font-size:21px;letter-spacing:-.02em;margin-bottom:8px}
 .steps p{margin:0;font-size:15.5px}
 .steps .when{display:block;font:500 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
-@media (min-width:860px){.steps{grid-template-columns:repeat(4,1fr);gap:16px}
-  .steps li:not(:last-child)::after{content:"";position:absolute;top:44px;right:-17px;width:18px;height:1px;background:rgba(205,178,127,.5)}}
+@media (min-width:860px){.steps{grid-template-columns:repeat(4,1fr);gap:16px}}
 
 /* testimonials (hidden until real quotes exist) */
 .quotes{display:grid;gap:16px}
@@ -282,6 +281,78 @@ footer .links a{display:inline-flex;align-items:center;min-height:44px}
 footer a:hover{color:var(--text)}
 @media (min-width:900px){footer .wrap{grid-template-columns:auto 1fr;align-items:center}footer .links{justify-content:flex-end}}
 
+/* poster fixes (Sam, Nov 30, from the "five poster fixes" reel): contrast, focus, scale, overlap, motion */
+/* 1. contrast: the punch word on a bright gold block */
+.pop{position:relative;display:inline-block;padding:0 .17em .02em .1em;margin-left:.02em;isolation:isolate}
+.pop::before{content:"";position:absolute;z-index:-1;left:0;right:0;top:-.06em;bottom:-.06em;border-radius:.1em;background:linear-gradient(180deg,#F6DEA3,#DDBE7E);box-shadow:0 18px 50px -14px rgba(246,222,163,.5);transform:rotate(-1.6deg)}
+.hero h1 .pop .it{color:#0B1A13}
+
+/* 2. focus: ads with the same reason to buy blur into one, a new reason stays sharp */
+.focus{margin:0 0 18px;border:1px solid var(--edge);border-radius:24px;background:radial-gradient(80% 90% at 15% 20%,rgba(14,42,33,.95),transparent 70%),var(--bg-2);overflow:hidden;display:grid;min-width:0}
+.focus-art{position:relative;padding:30px 22px 34px;overflow:hidden;min-width:0;container-type:inline-size}
+.fl{font:600 clamp(48px,15vw,116px)/.9 var(--sans);letter-spacing:-.045em;text-transform:uppercase;color:var(--text);white-space:nowrap}
+.fl span{display:block}
+.fl-blur{filter:blur(6px);opacity:.42}
+.fstack{position:relative;text-align:center}
+.focus-new{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:1;display:block;font:italic 500 clamp(38px,11vw,92px)/.95 var(--serif);letter-spacing:-.02em;color:#F2D79B;text-shadow:0 0 44px rgba(242,215,155,.28);white-space:nowrap}
+@supports (font-size:1cqi){.focus-new{font-size:clamp(34px,13cqi,92px)}}
+.focus-new::before{content:"";position:absolute;inset:-.45em -.35em;z-index:-1;background:radial-gradient(closest-side,rgba(7,19,15,.92),rgba(7,19,15,.6) 55%,rgba(7,19,15,0));border-radius:50%}
+.focus-cap{padding:0 22px 30px}
+.focus-cap .k{display:block;font:500 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--brass);margin-bottom:14px}
+.focus-cap p{margin:0;font:500 clamp(19px,2vw,24px)/1.4 var(--sans);letter-spacing:-.015em;color:var(--text);max-width:440px}
+.focus-cap p+p{margin-top:12px;font:400 16px/1.55 var(--sans);letter-spacing:0;color:var(--text-2)}
+@media (min-width:960px){.focus{grid-template-columns:1.2fr .8fr;align-items:center}.focus-art{padding:44px 40px 48px}.focus-cap{padding:40px 44px 40px 0}}
+
+/* 3. scale: step numbers too small, so they go big and run off the card */
+.steps .num{position:absolute;inset:0;overflow:hidden;border-radius:inherit;pointer-events:none}
+.steps .num b{position:absolute;right:-.05em;bottom:-.26em;font:500 clamp(150px,21vw,290px)/1 var(--serif);letter-spacing:-.04em;color:rgba(205,178,127,.13);-webkit-text-stroke:1.2px rgba(205,178,127,.55)}
+.steps li{padding-top:30px;padding-bottom:64px}
+.steps li > :not(.num){position:relative}
+@media (min-width:860px){.steps li{padding-bottom:150px}}
+
+/* 4. overlap: the headline runs over a brass seal, the letters on it flip dark */
+.ovl{position:relative;margin:18px 0;font-size:clamp(32px,4.6vw,54px);--cx:76%;--cy:56%;--r:1.25em;isolation:isolate}
+.ovl::before{content:"";position:absolute;z-index:-1;left:calc(var(--cx) - var(--r));top:calc(var(--cy) - var(--r));width:calc(var(--r) * 2);height:calc(var(--r) * 2);border-radius:50%;background:radial-gradient(circle at 34% 28%,#F3DBA6,#CDB27F 52%,#A8844C);box-shadow:0 30px 70px -24px rgba(205,178,127,.55),inset 0 0 0 .05em rgba(11,26,19,.22)}
+.guar .ovl h2,.ovl-in{font-size:1em;line-height:1.04;margin:0}
+.ovl h2{-webkit-mask:radial-gradient(circle var(--r) at var(--cx) var(--cy),transparent 99.4%,#000 100%);mask:radial-gradient(circle var(--r) at var(--cx) var(--cy),transparent 99.4%,#000 100%)}
+.ovl-in{position:absolute;inset:0;display:block;font-family:var(--sans);font-weight:600;letter-spacing:-.035em;text-wrap:balance;color:#0B1A13;-webkit-clip-path:circle(var(--r) at var(--cx) var(--cy));clip-path:circle(var(--r) at var(--cx) var(--cy));pointer-events:none}
+.ovl-in .it{color:#0B1A13}
+
+/* 5. motion: a slow brass swirl turns behind the compass, inner rings faster */
+.swirl{position:absolute;z-index:-1;left:50%;top:146px;width:min(980px,170vw);aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none;-webkit-mask:radial-gradient(closest-side,#000 35%,transparent 100%);mask:radial-gradient(closest-side,#000 35%,transparent 100%)}
+.swirl i{position:absolute;inset:calc(var(--k) * 7.2%);border-radius:50%;background:conic-gradient(from calc(var(--k) * 53deg),rgba(205,178,127,0) 0deg,rgba(205,178,127,.55) 140deg,rgba(205,178,127,0) 141deg 180deg,rgba(205,178,127,.35) 300deg,rgba(205,178,127,0) 301deg);-webkit-mask:radial-gradient(closest-side,transparent calc(100% - 1.6px),#000 calc(100% - 1.4px));mask:radial-gradient(closest-side,transparent calc(100% - 1.6px),#000 calc(100% - 1.4px));animation:spin calc(84s - var(--k) * 11s) linear infinite;will-change:transform}
+.js .final:not(.on) .swirl i,.still .swirl i{animation-play-state:paused}
+.final > .wrap{position:relative}
+
+/* instead of hiring: 3 rows, our facts only (council, Nov 29 + Nov 30) */
+.vs-wrap{margin-top:40px;display:grid;gap:16px}
+.vs{width:100%;border-collapse:separate;border-spacing:0;border:1px solid var(--edge);border-radius:var(--r);overflow:hidden;background:var(--panel);font-size:15.5px;line-height:1.5}
+.vs th,.vs td{padding:18px 20px;text-align:left;vertical-align:top;border-top:1px solid var(--edge)}
+.vs thead th{border-top:0;font:500 11px/1.2 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.vs thead th.us{color:var(--brass)}
+.vs tbody th{font-weight:600;color:var(--text);width:22%}
+.vs td{color:var(--text-2)}
+.vs td.us{color:var(--text);background:rgba(205,178,127,.07)}
+.vs caption,.vs .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:700px){
+  .vs thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .vs,.vs tbody,.vs tr,.vs th,.vs td{display:block;width:auto}
+  .vs tbody th{padding:18px 18px 8px;width:auto}
+  .vs td{border-top:0;padding:6px 18px 6px}
+  .vs td:last-child{padding-bottom:18px}
+  .vs td.us{background:none}
+  .vs td::before{content:attr(data-label);display:block;font:500 11px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+  .vs td.us::before{color:var(--brass)}
+}
+
+/* performance marketing, said loud (Sam, Nov 30: "performance marketing should be screamed throughout") */
+.pmband{position:relative;overflow:hidden;padding:76px 0 68px;background:radial-gradient(60% 90% at 90% 30%,rgba(205,178,127,.13),transparent 70%),var(--bg)}
+.pm-big{margin:0;font:600 clamp(54px,14.6vw,212px)/.84 var(--sans);letter-spacing:-.055em;color:var(--text);white-space:nowrap}
+.pm-big .it{display:block;margin-top:.04em;font-size:1.04em;letter-spacing:-.035em;color:#F2D79B}
+.pm-sub{margin:30px 0 0;max-width:600px;font:500 clamp(18px,1.9vw,23px)/1.45 var(--sans);letter-spacing:-.015em;color:var(--text)}
+.pm-sub span{color:var(--text-2)}
+.pmname{color:var(--brass);font-weight:600}
+
 /* reveal on scroll (content is visible without JS) */
 .js .rv{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
 .js .rv.in{opacity:1;transform:none}
@@ -289,7 +360,7 @@ footer a:hover{color:var(--text)}
 
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .ring img,.marq{animation:none}
+  .ring img,.marq,.swirl i{animation:none}
   .js .pause{display:none}
   .js .rv{opacity:1;transform:none;transition:none}
   .js .line.ready{stroke-dashoffset:0}
@@ -326,10 +397,10 @@ footer a:hover{color:var(--text)}
   <div class="ring" aria-hidden="true"><img src="assets/compass.svg" alt=""></div>
   <div class="wrap hero-grid">
     <div>
-      <span class="pill rv"><b>Meta ads</b>For online stores that already sell</span>
-      <h1 class="rv d1">Your Meta budget went up. Your sales <span class="it">didn't.</span></h1>
-      <p class="solve rv d2">The usual reason: the same few ads keep reaching the same people. SomethingWorks is the fix. We become your whole ads team, with new ads every week that reach the buyers your old ones never did. More sales from the money you already spend on Meta.</p>
-      <p class="lead rv d2"><strong>Every Monday you see what your budget brought back,</strong> against where you started.</p>
+      <span class="pill rv"><b>Performance marketing</b>For online stores on Meta</span>
+      <h1 class="rv d1">You keep spending more on Meta. Your sales stay <span class="pop"><span class="it">flat.</span></span></h1>
+      <p class="solve rv d2">The usual reason: the extra money goes to ads that all give the same reason to buy, so it finds more of the same kind of buyer. SomethingWorks is the fix. We become your <strong class="pmname">performance marketing team</strong>: new ads every week, each with a different reason to buy, run beside your best ones to reach new buyers. More sales from the money you already spend on Meta.</p>
+      <p class="lead rv d2"><strong>Every Monday you see what your budget brought back,</strong> against where you started. The target: a 20% better return on the same ad budget by day 90, set from your own numbers. Never a promise.</p>
       <div class="cta-row rv d3">
         <a class="btn btn-main" href="https://cal.com/samkhjeh/quick-chat">Book a 15-minute call <span class="arr" aria-hidden="true">&rarr;</span></a>
         <a class="btn btn-ghost" href="#ad-room">Start free in the Ad Room</a>
@@ -348,7 +419,7 @@ footer a:hover{color:var(--text)}
         <span class="chip brass">Example</span>
       </div>
       <div class="kpis">
-        <div class="kpi"><span>Sales, 30 days</span><strong data-count="126000" data-from="105000" data-prefix="$">$126,000</strong><em>+20% vs before</em></div>
+        <div class="kpi"><span>Monthly sales</span><strong data-count="126000" data-from="105000" data-prefix="$">$126,000</strong><em>+20% target</em></div>
         <div class="kpi"><span>Meta spend</span><strong>$30,000</strong><em class="flat">Same budget</em></div>
         <div class="kpi"><span>Return</span><strong data-count="4.2" data-from="3.5" data-dec="1" data-suffix="x">4.2x</strong><em>was 3.5x</em></div>
       </div>
@@ -375,26 +446,46 @@ footer a:hover{color:var(--text)}
   <button class="pause" type="button" aria-pressed="false" aria-label="Pause moving text"><span class="i-pause" aria-hidden="true"></span><span class="i-play" aria-hidden="true"></span></button>
   <div class="marq">
     <ul>
-      <li>Month to month</li><li>Your ad budget goes straight to Meta</li><li>One report every Monday</li><li>First month back at day 30</li><li>You approve, we ship</li><li>Your whole ads team</li>
+      <li>Month to month</li><li>Starting numbers in writing in week 1</li><li>One report every Monday</li><li>First month back at day 30</li><li>Launch: live within 14 days of access</li><li>Your performance marketing team</li>
     </ul>
     <ul aria-hidden="true">
-      <li>Month to month</li><li>Your ad budget goes straight to Meta</li><li>One report every Monday</li><li>First month back at day 30</li><li>You approve, we ship</li><li>Your whole ads team</li>
+      <li>Month to month</li><li>Starting numbers in writing in week 1</li><li>One report every Monday</li><li>First month back at day 30</li><li>Launch: live within 14 days of access</li><li>Your performance marketing team</li>
     </ul>
   </div>
 </div>
+
+<section class="pmband" aria-label="Performance marketing">
+  <div class="wrap">
+    <p class="pm-big rv">Performance <span class="it">marketing.</span></p>
+    <p class="pm-sub rv d1">Ads judged by one thing: the sales they bring back. <span>Not likes, not views. You see the number every Monday.</span></p>
+  </div>
+</section>
 
 <section class="sec" id="problem">
   <div class="wrap">
     <div class="sec-head">
       <span class="label rv">Why it happens</span>
       <h2 class="rv d1">Why sales go <span class="it">flat.</span></h2>
-      <p class="lead rv d2">Most stores run the same few ads for months. Meta keeps showing them to the same kind of people, so the new customers you need never see you.</p>
+      <p class="lead rv d2">Meta uses the ad itself to decide who sees it. Ads that give the same reason to buy, even brand-new ones, end up in front of the same kind of buyer. People who'd buy for a different reason never hear it.</p>
     </div>
+    <figure class="focus rv">
+      <div class="focus-art" aria-hidden="true">
+        <div class="fstack">
+          <div class="fl fl-blur"><span>Same ad</span><span>Same ad</span><span>Same ad</span><span>Same ad</span></div>
+          <span class="focus-new">A new reason.</span>
+        </div>
+      </div>
+      <figcaption class="focus-cap">
+        <span class="k">What your buyers see</span>
+        <p>Ads that give the same reason to buy blur into one, even with new pictures. To a buyer, it's the same ad.</p>
+        <p>A new reason to buy speaks to people the old one didn't. That's why we ship new ads every week, each with its own reason, and put your money behind the ones that sell.</p>
+      </figcaption>
+    </figure>
     <div class="flow">
       <div class="fcard rv">
         <span class="n">01</span>
-        <h3>The same few ads</h3>
-        <p>The ads that worked once keep running long after they stop finding anyone new.</p>
+        <h3>The same reason to buy</h3>
+        <p>New pictures, new videos, but every ad gives buyers the same reason to buy.</p>
         <svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="9" width="22" height="22" rx="4" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="10" y="5" width="22" height="22" rx="4" fill="none" stroke="currentColor" stroke-width="1.6" opacity=".55"/><rect x="16" y="1" width="20" height="20" rx="4" fill="none" stroke="currentColor" stroke-width="1.6" opacity=".3"/></svg>
       </div>
       <div class="fcard rv d1">
@@ -416,8 +507,8 @@ footer a:hover{color:var(--text)}
 <section class="sec" id="team" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head">
-      <span class="label rv">What you get</span>
-      <h2 class="rv d1">A whole ads team, <span class="it">without hiring one.</span></h2>
+      <span class="label rv">Your performance marketing team</span>
+      <h2 class="rv d1">A whole performance marketing team, <span class="it">without hiring one.</span></h2>
       <p class="lead rv d2">You approve, we ship. The work grows with what you spend, and you always know what your money brought back.</p>
     </div>
     <div class="bento">
@@ -454,13 +545,25 @@ footer a:hover{color:var(--text)}
         <h3>Social</h3><p>Your best ads turned into posts.</p>
       </div>
     </div>
+    <div class="vs-wrap rv">
+    <span class="label">Instead of hiring</span>
+    <table class="vs">
+      <caption>Instead of hiring: your own team compared with SomethingWorks</caption>
+      <thead><tr><th scope="col"><span class="sr">Compare</span></th><th scope="col">Hiring your own team</th><th scope="col" class="us">SomethingWorks</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Who does the work</th><td data-label="Hiring your own team">A media buyer, a creative strategist, a designer and editor, and an analyst. You find, hire and manage each one.</td><td class="us" data-label="SomethingWorks">All of them, from day one. You approve, we ship.</td></tr>
+        <tr><th scope="row">When the work starts</th><td data-label="Hiring your own team">Once you've found and hired each role.</td><td class="us" data-label="SomethingWorks">Your starting numbers in week 1. New work live from week 2.</td></tr>
+        <tr><th scope="row">What you're tied to</th><td data-label="Hiring your own team">A salary for each role.</td><td class="us" data-label="SomethingWorks">Month to month.</td></tr>
+      </tbody>
+    </table>
+    </div>
   </div>
 </section>
 
 <section class="sec" id="plans" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head">
-      <span class="label rv">Two plans</span>
+      <span class="label rv">Performance marketing plans</span>
       <h2 class="rv d1">Two ways to <span class="it">work with us.</span></h2>
     </div>
     <div class="plans">
@@ -469,7 +572,7 @@ footer a:hover{color:var(--text)}
         <h3>Grow what already <span class="it">works</span> on Meta.</h3>
         <p class="for">For stores already spending $30K or more a month on Meta.</p>
         <ul>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Your whole ads team, sized to what you spend</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Your whole performance marketing team, sized to what you spend</li>
           <li><svg aria-hidden="true"><use href="#i-check"/></svg>New ads every week, and new landing pages every month</li>
           <li><svg aria-hidden="true"><use href="#i-check"/></svg>Your best ads turned into posts for Instagram and Facebook</li>
           <li><svg aria-hidden="true"><use href="#i-check"/></svg>The Monday report: sales, spend and return against your baseline</li>
@@ -481,7 +584,7 @@ footer a:hover{color:var(--text)}
         </div>
         <div class="prot">
           <span class="k">Your protection</span>
-          <p>If by day 30 you don't think our ads beat what you had, your first month comes back. After that, miss a single week of new ads and that month is free.</p>
+          <p>Two things we put our fee on. New ads live every week from week 2, or that month's fee comes back. And at day 30 you judge ours against yours; if you'd rather keep yours, month one comes back.</p>
         </div>
       </article>
 
@@ -497,7 +600,7 @@ footer a:hover{color:var(--text)}
         </ul>
         <div class="prot">
           <span class="k">Your protection</span>
-          <p>Live within 14 days, or your first month comes back. At day 30, if you don't think we're on track, your first month comes back.</p>
+          <p>Live within 14 days of getting access, or your first month comes back. At day 30, if you don't think we're on track, your first month comes back.</p>
         </div>
       </article>
     </div>
@@ -514,14 +617,14 @@ footer a:hover{color:var(--text)}
 <section class="sec" id="how" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head">
-      <span class="label rv">How it works</span>
+      <span class="label rv">How our performance marketing works</span>
       <h2 class="rv d1">From a 15-minute call to <span class="it">your first Monday.</span></h2>
     </div>
     <ol class="steps">
-      <li class="rv"><span class="num">1</span><span class="when">Today</span><h3>A 15-minute call</h3><p>We look at what you spend on Meta and what it brings back, and tell you straight if we're a fit.</p></li>
-      <li class="rv d1"><span class="num">2</span><span class="when">Week 1</span><h3>Your starting numbers</h3><p>We check your tracking and put your starting numbers in writing, so every result is measured against them.</p></li>
-      <li class="rv d2"><span class="num">3</span><span class="when">From week 2</span><h3>The work goes live</h3><p>New ads, pages and posts every week. You approve, we ship.</p></li>
-      <li class="rv d3"><span class="num">4</span><span class="when">Every Monday</span><h3>One report</h3><p>Sales, spend and return against where you started, and what comes next.</p></li>
+      <li class="rv"><span class="num" aria-hidden="true"><b>1</b></span><span class="when">Today</span><h3>A 15-minute call</h3><p>We look at what you spend on Meta and what it brings back, and tell you straight if we're a fit.</p></li>
+      <li class="rv d1"><span class="num" aria-hidden="true"><b>2</b></span><span class="when">Week 1</span><h3>Your starting numbers</h3><p>We check your tracking and put your starting numbers in writing, so every result is measured against them.</p></li>
+      <li class="rv d2"><span class="num" aria-hidden="true"><b>3</b></span><span class="when">From week 2</span><h3>The work goes live</h3><p>New ads every week, plus the pages and posts that go with them. You approve, we ship.</p></li>
+      <li class="rv d3"><span class="num" aria-hidden="true"><b>4</b></span><span class="when">Every Monday</span><h3>One report</h3><p>Sales, spend and return against where you started, and what comes next.</p></li>
     </ol>
   </div>
 </section>
@@ -543,8 +646,11 @@ footer a:hover{color:var(--text)}
     <div class="guar rv">
       <div>
         <span class="label">What we guarantee</span>
-        <h2 style="margin:18px 0 18px">We guarantee the part that's <span class="it">ours.</span></h2>
-        <p class="lead">Your sales also depend on your product, your prices, your stock and your checkout, and those are yours. So we guarantee the work that moves the number, and you can check it in your own Ads Manager every week. Sales and return are tracked and reported every Monday. Never promised.</p>
+        <div class="ovl">
+          <h2>We guarantee the part that's <span class="it">ours.</span></h2>
+          <span class="ovl-in" aria-hidden="true">We guarantee the part that's <span class="it">ours.</span></span>
+        </div>
+        <p class="lead">Your sales also depend on your product, your prices, your stock and your checkout, and those are yours. So we guarantee the work that moves the number: new ads live every week from week 2, or that month's fee comes back. You can check it in your own Ads Manager every week. Sales and return are tracked and reported every Monday. Never promised.</p>
       </div>
       <p class="quote">Day 30 is <span class="it">your</span> call. If you don't think it's working, your first month comes back.</p>
     </div>
@@ -560,7 +666,6 @@ footer a:hover{color:var(--text)}
       <ul class="rv d2">
         <li><svg aria-hidden="true"><use href="#i-check"/></svg>5 teardowns free. No card needed.</li>
         <li><svg aria-hidden="true"><use href="#i-check"/></svg>Every ad links to its public page in the Meta Ad Library, so you can check it's real.</li>
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Paid plans add 20 new teardowns a month, from $49 a month.</li>
       </ul>
       <a class="btn btn-main rv d3" href="https://whop.com/somethingworks-ad-room/ad-room-free">Join the Ad Room free <span class="arr" aria-hidden="true">&rarr;</span></a>
     </div>
@@ -583,18 +688,23 @@ footer a:hover{color:var(--text)}
       <h2 class="rv d1">Before you <span class="it">book.</span></h2>
     </div>
     <div class="faq rv d1">
+      <details><summary>What is performance marketing?<span class="pm" aria-hidden="true">+</span></summary><p>Ads run to bring back sales you can count, not just views or likes. Every Monday we show you what your Meta budget brought back, against your starting numbers, and the next week's work goes to what's selling.</p></details>
       <details><summary>Is my ad budget part of your fee?<span class="pm" aria-hidden="true">+</span></summary><p>No. Your ad budget is separate and goes straight to Meta from your own account. Our fee is for the team and the work.</p></details>
       <details><summary>Is there a long contract?<span class="pm" aria-hidden="true">+</span></summary><p>No. Every plan is month to month.</p></details>
       <details><summary>Do you guarantee sales?<span class="pm" aria-hidden="true">+</span></summary><p>No. Your sales also depend on your product, prices, stock and checkout. We guarantee the work, and we report your sales and return every Monday against your starting numbers.</p></details>
       <details><summary>How much of my time does it take?<span class="pm" aria-hidden="true">+</span></summary><p>Very little. We need access to your ad account and your store's reports, and your OK on new work. We do the rest.</p></details>
+      <details><summary>How soon will I see a change?<span class="pm" aria-hidden="true">+</span></summary><p>Your starting numbers go in writing in week 1, and the new work goes live from week 2. On Launch, you're live within 14 days of getting access. Every Monday report shows the change against your starting numbers. On Scale, the target is a 20% better return on the same ad budget by day 90. It's a target, never a promise.</p></details>
+      <details><summary>Who is it not a fit for?<span class="pm" aria-hidden="true">+</span></summary><p>Stores that sell mostly on Amazon or other marketplaces, dropshipping stores, and stores below both of our bars: $30K a month on Meta for Scale, or $600K a year in sales for Launch. If that's you, the free Ad Room is the better start.</p></details>
       <details><summary>Which plan is right for me?<span class="pm" aria-hidden="true">+</span></summary><p>Scale is for stores already spending $30K or more a month on Meta. Launch is for brands with $600K or more a year in sales that want their own site to sell more. Not sure? That's what the 15-minute call is for.</p></details>
     </div>
   </div>
 </section>
 
 <section class="final">
+  <div class="swirl" aria-hidden="true"><i style="--k:0"></i><i style="--k:1"></i><i style="--k:2"></i><i style="--k:3"></i><i style="--k:4"></i><i style="--k:5"></i></div>
   <div class="wrap">
     <img class="rv" src="assets/compass.svg" alt="" width="72" height="72" loading="lazy" decoding="async">
+    <span class="label rv" style="margin:0 auto 22px">Performance marketing for online stores</span>
     <h2 class="rv d1">Every ad account has something that <span class="it">works.</span></h2>
     <p class="rv d2">We find it, and put your money behind it.</p>
     <div class="cta-row rv d3">
@@ -610,7 +720,7 @@ footer a:hover{color:var(--text)}
   <div class="wrap">
     <div class="row">
       <a class="brand" href="#top" aria-label="SomethingWorks home"><img src="favicon.svg" alt="" width="26" height="26"><span class="wm">Someth<span class="idot">ı<svg viewBox="-10 -10 20 20" aria-hidden="true"><use href="#i-star"/></svg></span>ng<em>Works</em></span></a>
-      <span>Meta ads for online stores · Dubai</span>
+      <span>Meta performance marketing for online stores · Dubai</span>
     </div>
     <div class="row links">
       <a href="https://cal.com/samkhjeh/quick-chat">Book a call</a>
@@ -622,6 +732,16 @@ footer a:hover{color:var(--text)}
 </footer>
 
 <script>
+/* poster fix 5: the swirl only turns while the close is on screen */
+(function(){
+  var hasIO = 'IntersectionObserver' in window;
+  var fin = document.querySelector('.final');
+  if(fin){
+    if(!hasIO){ fin.classList.add('on'); }
+    else { new IntersectionObserver(function(en){ fin.classList.toggle('on', en[0].isIntersecting); }).observe(fin); }
+  }
+})();
+
 (function(){
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var els = [].slice.call(document.querySelectorAll('.rv'));
